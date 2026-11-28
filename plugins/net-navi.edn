@@ -1,0 +1,6 @@
+{:repository "https://github.com/GigiaJ/net-navi"
+ :branch "release"
+ :commit "642829938d4b8e33905f275beba871cca3e78808"
+ :name "Net-Navi"
+ :author "GigiaJ"
+ :description "Megaman Battle Network Inspired Plugin."}

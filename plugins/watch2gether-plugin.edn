@@ -1,0 +1,6 @@
+{:repository "https://github.com/GigiaJ/watch2gether-plugin"
+ :branch "release"
+ :commit "1bd0b55449b7b41e381f744d02320d85da952398"
+ :name "Watch2Gether"
+ :author "GigiaJ"
+ :description "Watch2gether plugin"}
