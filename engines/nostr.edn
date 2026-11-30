@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/Nostr-Engine"
  :branch "release"
- :commit "ebc4a5708b7a8e63ef5ef6e4ca3751ad6fafb888"
+ :commit "b1538abc93ef6002b52efdff98f8d5126150022b"
  :name "Nostr"
  :author "Paradise Chat"
  :description "Official Nostr protocol engine."}
