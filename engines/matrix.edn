@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/Matrix-Engine"
  :branch "release"
- :commit "8cf59a953108906b898371e8579db048e409f73e"
+ :commit "e12ffc9c1c5bfbedf39bb5c56b9fb2b09f7d0332"
  :name "Matrix"
  :author "Paradise Chat"
  :description "Official Matrix protocol engine."}
