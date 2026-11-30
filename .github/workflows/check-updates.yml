@@ -1,0 +1,63 @@
+name: Check Registry Module Updates
+
+on:
+  schedule:
+    # Poll all downstream module branches every 6 hours
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      module:
+        description: 'Optional module or repo filter (e.g. plugins/link-previews or GigiaJ/link-previews)'
+        required: false
+        default: ''
+      force:
+        description: 'Re-open PR even if a previous PR for the same SHA was closed'
+        type: boolean
+        required: false
+        default: false
+      dry_run:
+        description: 'Check and validate updates without opening or updating PRs'
+        type: boolean
+        required: false
+        default: false
+  repository_dispatch:
+    types:
+      - module-release
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: check-registry-updates
+  cancel-in-progress: false
+
+jobs:
+  check-updates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Community Repo
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.REGISTRY_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Setup Babashka
+        uses: turtlequeue/setup-babashka@v1.7.0
+        with:
+          babashka-version: '1.3.190'
+
+      - name: Configure Git Identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Check Downstream Modules and Open PRs
+        env:
+          GH_TOKEN: ${{ secrets.REGISTRY_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+          BASE_BRANCH: main
+          FILTER_MODULE: ${{ github.event.inputs.module || github.event.client_payload.module || github.event.client_payload.repository || '' }}
+          FORCE_UPDATE: ${{ format('{0}', github.event.inputs.force) }}
+          DRY_RUN: ${{ format('{0}', github.event.inputs.dry_run) }}
+        run: bb scripts/check_updates.clj --create-prs
