@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/paradise-tutorial"
  :branch "release"
- :commit "203d4a48408ea06aa030950cb8ad99f3d5ead321"
+ :commit "c8b81a7c2dbd8f1185f6f1e82aea97d8a0e5b856"
  :name "Paradise Tutorial"
  :author "GigiaJ"
  :description "A tutorial plugin to help you get familiar with Paradise."}
