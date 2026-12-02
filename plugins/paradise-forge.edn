@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/paradise-forge"
  :branch "release"
- :commit "33b64d99b4d4a941af30d1d96374f335311d7074"
+ :commit "80bc8c3cba0bac4fd216e5f19d99f1ae5f760422"
  :name "Paradise Forge"
  :author "GigiaJ"
  :description "Forge plugins right in Paradise and see them work in real-time."}
