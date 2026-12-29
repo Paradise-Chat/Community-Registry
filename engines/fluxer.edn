@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/Fluxer-Engine"
  :branch "release"
- :commit  "42e5897c50f0b197f6b831b256a647c39fecf24d"
+ :commit  "5ca3cd32fb2fd3c01c320cbda3c857c85beeaa15"
  :name "Fluxer"
  :author "Paradise Chat"
  :description "Official Fluxer engine."}
