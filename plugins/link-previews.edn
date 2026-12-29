@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/link-previews"
  :branch "release"
- :commit "f2cbdab79d91092a0e456719dd8e9ae28d9bf2a3"
+ :commit "94415eed2fc983f44daeb9616f0d843cf917796c"
  :name "Link Previews"
  :author "GigiaJ"
  :description "Expanded Link Preview support."}
