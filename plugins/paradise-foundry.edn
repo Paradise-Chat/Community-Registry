@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/paradise-foundry"
  :branch "release"
- :commit "05ebaffd9009497215bd3d49a9d7e1c99d0c3f75"
+ :commit "5eb4ffff6a8391440839fcb0e7e7aedc89528c5e"
  :name "Paradise Foundry"
  :author "GigiaJ"
  :description "Embed FoundryVTT and sync with Foundry via Foundry plugin."}
