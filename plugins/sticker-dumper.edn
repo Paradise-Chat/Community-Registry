@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/sticker-dumper"
  :branch "release"
- :commit "2225e61d33ab960a61efd8a616f008409c478c9b"
+ :commit "b4e4d0a371c40adb1fb63c7a4806c9049540dca5"
  :name "Sticker Dumper"
  :author "GigiaJ"
  :description "Dump stickers from certain vendors."}
