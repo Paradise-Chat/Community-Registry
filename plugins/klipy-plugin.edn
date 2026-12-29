@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/klipy-plugin"
  :branch "release"
- :commit "c023efd2bba6ed6cfab484ce2144fbfbd602d285"
+ :commit "8044c40707a0edebef4c58d330a473743e1caf08"
  :name "Klipy-Plugin"
  :author "GigiaJ"
  :description "Klipy plugin. Send gifs and such."}
