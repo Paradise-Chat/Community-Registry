@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/paradise-translator"
  :branch "release"
- :commit "632cd804e623c2d5da48c849bf69862b53eba56b"
+ :commit "73f7aac3019d7d49b83f322dc0bf36ab778867cd"
  :name "Translation Assistant"
  :author "GigiaJ"
  :description "A tool to live translate Paradise without any external tools."}
