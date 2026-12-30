@@ -1,6 +1,6 @@
 {:repository "https://github.com/GigiaJ/Discord-Engine"
  :branch "release"
- :commit "f81e08577d8326e11e1a3f9bdae564ba1baa9456"
+ :commit "44adad7cae870c09f62b1eeabba92e85e071132a"
  :name "Discord"
  :author "Paradise Chat"
  :description "Official Discord engine."}
